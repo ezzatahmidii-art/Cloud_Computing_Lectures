@@ -1,0 +1,6 @@
+{
+  "name": "منصة متاجر | Matajer Platform",
+  "description": "منصة عربية تفاعلية حديثة تجمع المتاجر الإلكترونية ومقدمي الخدمات في مكان واحد لتصفح المنتجات والخدمات وإدارة الطلبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
